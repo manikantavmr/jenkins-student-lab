@@ -4,11 +4,9 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 VERSION = os.environ.get("APP_VERSION", "dev")
 WELCOME = "Welcome to the Student Shop"
 
-
 def final_price(price, discount_percent):
     """Return the price after the discount."""
     return price - (price * discount_percent / 100)
-
 
 def get_page(path):
     """Return the status code and the text for a page."""
